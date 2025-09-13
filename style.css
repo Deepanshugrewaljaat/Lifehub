@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f9f6;
+    color: #222;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e7e34;
+    padding: 15px 25px;
+    color: #fff;
+    border-radius: 0 0 10px 10px;
+}
+
+header .logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+header .nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+header .nav-links a:hover {
+    text-decoration: underline;
+    color: #cce6d4;
+}
+
+/* Welcome Heading */
+.welcome-heading {
+    margin: 20px 0;
+}
+
+/* Layout */
+main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Containers */
+.left-container,
+.right-container {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Section Style */
+section {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Todo Section */
+.todo input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.todo input:focus {
+    border-color: #1e7e34;
+    box-shadow: 0 0 5px rgba(30, 126, 52, 0.3);
+}
+
+.todo button {
+    background: #1e7e34;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.todo button:hover {
+    background: #166327;
+    transform: scale(1.05);
+}
+
+/* Notes Section */
+.note-input input,
+.note-input textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.note-input input:focus,
+.note-input textarea:focus {
+    border-color: #1e7e34;
+    box-shadow: 0 0 5px rgba(30, 126, 52, 0.3);
+}
+
+.note-input button {
+    background: #1e7e34;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.note-input button:hover {
+    background: #166327;
+    transform: scale(1.05);
+}
+
+/* Note Cards */
+.note-card {
+    background: #fdfdfd;
+    border-left: 4px solid #1e7e34;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.note-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.delete-note {
+    background: transparent;
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.delete-note:hover {
+    background: #ff4d4d;
+    color: white;
+}
+
+/* Weather Section */
+.city-input input {
+    padding: 8px;
+    width: calc(100% - 60px);
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.city-input input:focus {
+    border-color: #1e7e34;
+    box-shadow: 0 0 5px rgba(30, 126, 52, 0.3);
+}
+
+.city-input button {
+    background: #1e7e34;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.city-input button:hover {
+    background: #166327;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s ease;
+}
+
+.todo-item:hover {
+    background: #f1f1f1;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: red;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.3s ease;
+}
+
+.delete-btn:hover {
+    transform: scale(1.1);
+    color: darkred;
+}

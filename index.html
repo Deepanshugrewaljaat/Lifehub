@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeHub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="">LifeHub</a>
+        </div>
+        </div>
+        <div class="nav-links">
+            <a href="">Home</a>
+            <a href="">Settings</a>
+        </div>
+    </header>
+
+    <div class="welcome-heading">
+        <h2>
+            Good morning ,<br>
+            Deepanshu
+
+        </h2>
+
+    </div>
+    <main>
+        <div class="left-container">
+            <section class="todo">
+                <h1>Todo Manager</h1>
+                <input id="todo-input" type="text" placeholder="Enter Your task...">
+                <button id="todo-button" class="todo-button">Add</button>
+                <div  id="todo-list" class="todo-list">
+
+                </div>
+
+            </section>
+            <section class="notes">
+                <h1>📝 Notes</h1>
+                <div class="note-input">
+                    <input type="text" id="note-title" placeholder="Note Title">
+                    <textarea id="note-content" placeholder="Write your note..."></textarea>
+                    <button id="add-note">Add Note</button>
+                </div>
+                <div id="notes-list"></div>
+            </section>
+        </div>
+        <div class="right-container">
+            <section class="weather">
+                <img id="weather-icon" src="" alt="">
+                <div class="weather-content">
+                    <div id="temp" class="temp"></div>
+                    <div id="city" class="city"></div>
+                </div>
+            </section>
+            <div class="city-input">
+                <input type="text" id="cityName" placeholder="Enter your city">
+                <button id="saveCity">Save</button>
+            </div>
+            <section class="thought">
+                <h1>Quote of the Day</h1>
+                <p id="thought-text"></p>
+                <p id="thought-author"></p>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>Made by Deepanshu with ❤️</footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
